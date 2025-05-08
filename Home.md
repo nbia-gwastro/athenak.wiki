@@ -7,6 +7,7 @@ The top-level AthenaK directory is denoted $athenak, and the relative build dire
 ```
 module load astro
 module load cuda/12.8 # compatible with gcc-version <= 14
+module load inteloneapi/mpi/2021.15 # a CUDA-aware MPI
 
 cmake \
 -D Kokkos_ENABLE_CUDA=On \
